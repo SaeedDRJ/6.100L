@@ -38,9 +38,43 @@ Created on Mon Oct 19 17:08:16 2026
 #     print(word, "!!!")
 
 
-s = "aaaaaaaaaabcaaaa"
-seen = ""
-for char in s:
-    if char not in seen:
-        seen += char
-print(len(seen))
+# s = "aaaaaaaaaabcaaaa"
+# seen = ""
+# for char in s:
+#     if char not in seen:
+#         seen += char
+# print(len(seen))
+
+# guess = 0
+# x = int(input("Enter an integer: "))
+# while guess**2 < x:
+#     guess += 1
+# if guess**2 == x:
+#     print("Square root of")
+
+# guess = 0 
+# neg_flag = False
+# x = int(input("Enter an integer: "))
+# if x < 0:
+#     neg_flag = True
+# while guess**2 < x:
+#     guess = guess + 1
+# if guess**2 == x:
+#     print("Square root of", x, "is", guess)
+# else:
+#     print(x, "is not a perfect square")
+#     if neg_flag:
+#         print("Just checking ... did you mean", -x, "?")
+
+found = False
+secret = 100
+for i in range(1, 11):
+    if i == secret:
+        found = True
+if not found:
+    print("not found :(")
+else:
+    print("yes you found it")
+
+
+    
