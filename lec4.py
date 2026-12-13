@@ -66,15 +66,31 @@ Created on Mon Oct 19 17:08:16 2026
 #     if neg_flag:
 #         print("Just checking ... did you mean", -x, "?")
 
-found = False
-secret = 100
-for i in range(1, 11):
-    if i == secret:
-        found = True
-if not found:
-    print("not found :(")
+# found = False
+# secret = 100
+# for i in range(1, 11):
+#     if i == secret:
+#         found = True
+# if not found:
+#     print("not found :(")
+# else:
+#     print("yes you found it")
+
+cube = int(input("Enter an integer: "))
+           
+for guess in range(abs(cube)+1):
+    if guess**3 >= abs(cube):
+        break
+    
+if guess**3 != abs(cube):
+    print(cube, "is not a perfect number")
 else:
-    print("yes you found it")
+    if cube < 0:
+        guess = -guess
+    print("Cube root of", str(cube), "is", str(guess))
+
+
+
 
 
     
